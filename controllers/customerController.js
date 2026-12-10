@@ -79,6 +79,7 @@ const getAllCustomers = async (req, res) => {
 
     }
 };
+
 // 3. SINGLE CUSTOMER
 const getSingleCustomer = async (req, res) => {
     try {
